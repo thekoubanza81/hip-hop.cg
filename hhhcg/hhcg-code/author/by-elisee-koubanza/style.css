@@ -1,0 +1,330 @@
+/*###########################
+####  Global parameters  ####
+###########################*/
+
+body
+{
+    font-family: Calibri;
+    margin: 0px;
+    border: 0px;
+    padding: 0px;
+    width: 100%;
+}
+
+
+
+
+
+/*###########################
+####        Header       #### 
+###########################*/
+
+.logo
+{
+    float: center;
+    font-size: 40px;
+    background-color: rgb(2, 4, 32);
+    text-align: center;
+    float: center;
+    color: white;
+    width: 100%;
+    border-top: 0px;
+    margin-top: 0px;
+    padding-top: 20px;
+    border-bottom: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 20px;
+}
+
+.menu
+{
+    list-style: none;
+}
+
+@media (max-width:256px)
+{
+    .menu-btn
+    {
+        margin: auto 45%;
+        background-color: rgb(2, 4, 32);
+        color: #fff;
+        border: 0;
+        border-radius: 4px;
+        font-weight: bolder;
+        padding: 2.5px 2.5px;
+    }
+
+    .menu
+    {
+        display: none;
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+        font-weight: bold;
+        padding: 0px;
+        margin: auto 1px;
+    }
+
+    .menu > a
+    {
+        color: rgb(2, 4, 32);
+        text-decoration: none;
+    }
+
+    hr
+    {
+        margin-top: 18px;
+    }
+
+    .menu-btn:hover > .menu
+    {
+        display: block;
+    }
+
+    .main.index
+    {
+        margin: auto 5px;
+    }
+}
+
+@media (max-width:320px)
+{
+    .menu
+    {
+        display: flex;
+        text-align: center;
+        align-items: center;
+        font-weight: bold;
+        padding: 1px;
+    }
+
+    .menu > a
+    {
+        color: rgb(2, 4, 32);
+        text-decoration: none;
+    }
+
+    .main.index
+    {
+        margin: auto 5px;
+    }
+
+    hr
+    {
+        margin-top: 18px;
+    }
+}
+
+@media (max-width:360px)
+{
+    .menu
+    {
+        display: flex;
+        margin: auto 1%;
+        font-weight: bold;
+    }
+
+    .menu > a
+    {
+        color: rgb(2, 4, 32);
+        text-decoration: none;
+    }
+
+    .main.index
+    {
+        margin: auto 5px;
+    }
+
+    hr
+    {
+        margin-top: 18px;
+    }
+}
+
+@media (min-width:360px)
+{
+    #menu
+    {
+        width: 100%;
+        margin-left: 22px;
+    }
+
+    .menu
+    {
+        display: flex;
+        margin: auto 1%;
+        font-weight: bold;
+    }
+
+    .menu > a
+    {
+        color: rgb(2, 4, 32);
+        text-decoration: none;
+    }
+
+    .main.index
+    {
+        margin: auto 5px;
+    }
+
+    hr
+    {
+        margin-top: 18px;
+    }
+}
+
+@media (min-width:430px)
+{
+    #menu
+    {
+        width: 100%;
+        margin-left: 40px;
+    }
+
+    .menu
+    {
+        display: flex;
+        margin: auto 1%;
+        font-weight: bold;
+    }
+
+    .menu > a
+    {
+        color: rgb(2, 4, 32);
+        text-decoration: none;
+    }
+
+    .main.index
+    {
+        margin: auto 5px;
+    }
+
+    hr
+    {
+        margin-top: 18px;
+    }
+}
+
+@media (min-width:460px)
+{
+    #menu
+    {
+        width: 100%;
+        margin-left: 55px;
+    }
+}
+
+@media (min-width:490px)
+{
+    #menu
+    {
+        width: 100%;
+        margin-left: 60px;
+    }
+}
+
+@media (min-width:510px)
+{
+    #menu
+    {
+        width: 100%;
+        margin-left: 70px;
+    }
+}
+
+@media (max-width:500px)
+{
+    #menu
+    {
+        width: 100%;
+        padding: 0;
+    }
+
+    .menu
+    {
+        display: flex;
+        margin: auto 1%;
+        font-weight: bold;
+    }
+
+    .menu > a
+    {
+        color: rgb(2, 4, 32);
+        text-decoration: none;
+    }
+
+    .main.index
+    {
+        margin: auto 5px;
+    }
+
+    hr
+    {
+        margin-top: 18px;
+    }
+}
+
+
+
+
+
+
+/*###########################
+####        Footer       #### 
+###########################*/
+
+
+
+footer
+{
+    background-color: rgb(22, 21, 21);
+    color: white;
+    margin: 0px;
+    border: 0px;
+    padding: 0px;
+    width: 100%;
+}
+
+.footer_items
+{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 3px;
+}
+
+.foot_bloc
+{
+    margin-right: 10px;
+    margin-left: 3px;
+}
+
+a
+{
+    color: white;
+    text-decoration: none;
+}
+a:hover
+{
+    background-color: transparent;
+    text-decoration: underline;
+    font-weight: bold;
+}
+a:visited
+{
+    text-decoration: underline;
+    background-color: transparent ;
+    font-weight: none;
+}
+
+#contact_us
+{
+    font-weight: bold;
+    margin-left: 3px;
+}
+
+#copyright
+{
+    text-align: center;
+    color: white;
+}
+
